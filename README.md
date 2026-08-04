@@ -14,7 +14,7 @@ Copy any skill folder into your Claude Code skills directory:
 
 ```bash
 # Clone the repo
-git clone https://github.com/hohuyblon-stack/zerotask.git
+git clone https://github.com/builtbyhuy/zerotask.git
 
 # Copy a specific skill
 cp -r zerotask/skills/tdd-workflow ~/.claude/skills/
